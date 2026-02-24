@@ -1,0 +1,155 @@
+
+h1, p{
+    margin: 0;
+}
+
+body {
+  counter-reset: chapter-counter; 
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Tourney';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../assets/fonts/tourney-v16-latin-600.woff2') format('woff2');
+}
+
+
+@font-face {
+  font-display: swap; 
+  font-family: 'Staatliches';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../assets/fonts/staatliches-v15-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Francois One';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../assets/fonts/francois-one-v22-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Farro';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../assets/fonts/farro-v15-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'PT Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../assets/fonts/pt-sans-v18-latin-regular.woff2') format('woff2');
+}
+
+.container{
+    width: 1200px;
+    margin: 0 auto;
+    
+}
+
+.header{
+    height: 80px;
+    margin-bottom: 70px;
+    
+}
+
+.header_menu{
+    display: flex;
+    
+    align-items: center;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    width: 261px;
+    padding-left: 50px;
+}
+
+.menu_item{
+   list-style-type: none; 
+}
+
+.lang_link{
+    text-decoration: none;
+    font-family: 'Tourney';
+    font-size: 22px;
+    color: #000000;
+}
+
+.link{
+    text-decoration: none;
+    font-family: 'Staatliches';
+    font-size: 22px;
+    color: #000000;
+}
+
+.logo{
+    margin-left: auto;
+}
+
+
+.title {
+    position: relative;         
+    display: inline-block;
+    font-family: 'Francois One';
+    font-size: 36px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-right: 80px;         
+    margin-bottom: 40px;  
+    counter-increment: chapter-counter;   
+}
+
+.title::after {
+    content: "Chapter " counter(chapter-counter);        
+    position: absolute;
+    top: 0;                    
+    left: 100%;                
+    margin-left: 10px;
+    font-family: 'Farro';          
+    font-size: 16px;            
+    font-weight: 300;        
+    text-transform: none;       
+    white-space: nowrap;
+    letter-spacing: 4%;        
+}
+
+.underline{
+    text-decoration: underline;
+}
+
+.italic-text{
+    font-style: italic;
+}
+
+.bold_text{
+    font-weight: bold;
+}
+
+.mark_text{
+    background-color: #DADADA;
+}
+
+.chapter{
+    margin-bottom: 70px;
+}
+
+.chapter:last-child{
+    margin-bottom: 90px;
+}
+
+.info{
+    font-family: 'PT Sans';
+    color: #000000;
+    font-size: 28px;
+    line-height: 48px;
+    margin-bottom: 40px;
+}
